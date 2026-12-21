@@ -5,8 +5,8 @@
   "note": "本文件是全局索引；每个项目的详细清单见 <project>/version.json（由 CI 在发布时自动更新）",
   "projects": {
     "baidupan-checkin": {
-      "latest": "0.6.10",
-      "tag": "baidupan-checkin-v0.6.10",
+      "latest": "0.6.11",
+      "tag": "baidupan-checkin-v0.6.11",
       "released_at": "2026-12-21T10:00:57Z",
       "description": "百度网盘自动签到（纯协议，Bun/TS）",
       "platforms": [
@@ -20,8 +20,8 @@
       ],
       "manifest_url": "https://raw.githubusercontent.com/wuhao1477/artifacts/main/baidupan-checkin/version.json",
       "release_url": "https://github.com/wuhao1477/artifacts/releases/tag/baidupan-checkin-v0.6.9",
-      "updated_at": "2026-12-21T18:12:54Z"
+      "updated_at": "2026-12-21T18:32:00Z"
     }
   },
-  "updated_at": "2026-12-21T18:12:54Z"
+  "updated_at": "2026-12-21T18:32:00Z"
 }
