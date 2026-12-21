@@ -4,8 +4,8 @@
   "repo": "wuhao1477/artifacts",
   "source_repo": "wuhao1477/baidu-netdisk-checkin",
   "tag_prefix": "baidupan-checkin-",
-  "latest": "0.6.9",
-  "tag": "baidupan-checkin-v0.6.9",
+  "latest": "0.6.10",
+  "tag": "baidupan-checkin-v0.6.10",
   "released_at": "2026-12-21T10:00:57Z",
   "previous_latest": "0.6.5",
   "release_url": "https://github.com/wuhao1477/artifacts/releases/tag/baidupan-checkin-v0.6.9",
@@ -22,5 +22,5 @@
     "SHA256SUMS.txt": "https://github.com/wuhao1477/artifacts/releases/download/baidupan-checkin-v0.6.9/SHA256SUMS.txt"
   },
   "notes": "本文件由源码库 CI 在每次发布时自动重写；latest=null 表示还没有任何发布",
-  "updated_at": "2026-12-21T16:24:49Z"
+  "updated_at": "2026-12-21T18:12:54Z"
 }
