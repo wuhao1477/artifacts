@@ -31,7 +31,7 @@ Release 页  : https://github.com/wuhao1477/artifacts/releases/tag/<project>-v<v
 单项目清单  : https://raw.githubusercontent.com/wuhao1477/artifacts/main/<project>/version.json
 ```
 
-Tag 命名规范：**`<project>-v<semver>`**（例：`baidupan-checkin-v0.6.12-alpha.6`）。
+Tag 命名规范：**`<project>-v<semver>`**（例：`baidupan-checkin-v0.6.13-alpha.6`）。
 产物名规范：**`<project>-<平台>-<架构>[-<libc>][.exe]`**（例：`baidupan-checkin-linux-x64-musl`），保证同一个项目的产物在版本间保持同名，客户端才能自动更新。
 
 ---
